@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fortunemih08.github.io/MIH-Industrial/sitemap.xml
